@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi, I'm Shubham 👋
 
-<!--
-**shen947/shen947** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Engineer with ~4 years building cloud data platforms and applied-AI tools on enterprise data (GCP · BigQuery · Airflow · dbt). Based in Mumbai, India.
 
-Here are some ideas to get you started:
+**What I work on**
+- Reliable batch pipelines and dimensional models (Kimball, SCD Type 1/2) with automated data quality tests
+- LLM tools that sit on top of real enterprise data: metadata generation with a critic agent and human review, and natural-language Q&A over warehouse tables
+- Data governance work: lineage, metadata and reconciliation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Python · SQL · BigQuery · Cloud Composer / Airflow · dbt · Gemini / Vertex AI · Google ADK · LangChain · Tableau · GitHub Actions
+
+**Public demos**
+- [CommerceGuard Lab](https://commerceguard-lab.pages.dev/): checks whether a simulated checkout matches what the shopper asked for, with a synthetic event pipeline and data-quality checks behind the dashboard
+- [Context Lineage Lab](https://context-lineage-lab.pages.dev/): an interactive walkthrough of column lineage, generated metadata and human review, built on fictional data
+
+Work projects are not published here. The demos above are independent and use synthetic or fictional data.
+
+**Recognition:** Codeicon 4.0 hackathon winner · #90 globally, Meta Global Hackathon 2022 · Finalist, Nomura KakushIn 6.0
+
+📫 [LinkedIn](https://www.linkedin.com/in/shubham-singh7882/) · shubham.singh.dataeng@gmail.com
