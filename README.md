@@ -31,4 +31,4 @@ Finalist, Scaler × Wispr Flow *India Runs on Voice* 2026 · Winner, Codeicon 4.
 
 If one of these projects is useful to you, a ⭐ helps other people find it.
 
-📫 [LinkedIn](https://www.linkedin.com/in/shubham-singh7882/) · shubham.singh.dataeng@gmail.com
+🌐 [shen947.github.io](https://shen947.github.io) · 📫 [LinkedIn](https://www.linkedin.com/in/shubham-singh7882/) · shubham.singh.dataeng@gmail.com
