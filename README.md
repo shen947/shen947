@@ -18,7 +18,7 @@ By day I build cloud data platforms and LLM tools on enterprise data (GCP · Big
 #### 🛠️ What I work on
 
 - Reliable batch pipelines and dimensional models (Kimball, SCD Type 1/2) with automated data-quality tests
-- LLM tools on top of real enterprise data: metadata generation with a critic agent and human review, and natural-language Q&A over warehouse tables
+- LLM tools on top of real enterprise data: a metadata platform (writer agent, critic agent, human review) used by 20+ teams, and a data assistant used by 200+ people
 - Voice agents for Indian languages: Hinglish, Hindi and Marathi speech, with safety checks in code
 
 **Stack:** Python · SQL · BigQuery · Cloud Composer / Airflow · dbt · DuckDB · FastAPI · Gemini / Vertex AI · Claude · Google ADK · LangChain · Tableau · GitHub Actions
@@ -27,7 +27,7 @@ Work projects are not published here. Everything above is independent and uses s
 
 #### 🏆 Recognition
 
-Finalist, Scaler × Wispr Flow *India Runs on Voice* 2026 · Winner, Codeicon 4.0 hackathon · #90 globally, Meta Global Hackathon 2022 · Finalist, Nomura KakushIn 6.0
+Finalist, Scaler × Wispr Flow *India Runs on Voice* 2026 · Winner, Codeicon 4.0 hackathon 2022 · #90 globally and #38 in APAC, Meta Global Hackathon 2022 · Finalist, Nomura KakushIn 6.0 2022 (top 10 of 160+ teams)
 
 If one of these projects is useful to you, a ⭐ helps other people find it.
 
