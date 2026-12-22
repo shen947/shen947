@@ -2,9 +2,9 @@
 
 **Give me the mess. I'll build the system.**
 
-I'm a data engineer in Mumbai. At work I build pipelines and AI tools on GCP, BigQuery, Airflow and dbt. After hours I build open-source tools that turn messy speech and screenshots into something that works, each with tests and an honest list of where it fails.
+I'm a data engineer and AI engineer in Mumbai. At work I build pipelines and AI tools on GCP, BigQuery, Airflow and dbt. After hours I build open-source tools that turn messy speech and screenshots into something that works.
 
-[![Shubham Singh, drawn in lines of speech and SQL. Give me the mess, I'll build the system.](https://shen947.github.io/img/og.png)](https://shen947.github.io)
+[![Shubham Singh, drawn in lines of speech and SQL. Give me the mess, I'll build the system.](https://shen947.github.io/img/og.png?v=4)](https://shen947.github.io)
 
 #### 🚀 Featured projects
 
@@ -33,4 +33,4 @@ Finalist, Scaler × Wispr Flow *India Runs on Voice* 2026 · Winner, Codeicon 4.
 
 If one of these projects is useful to you, a ⭐ helps other people find it.
 
-🌐 [shen947.github.io](https://shen947.github.io) · 📫 [LinkedIn](https://www.linkedin.com/in/shubham-singh7882/) · shubham.singh.dataeng@gmail.com
+🌐 [shen947.github.io](https://shen947.github.io) · 📫 [LinkedIn](https://www.linkedin.com/in/shubham-singh7882/) · [Claude](https://claude.ai/u/shubham-builds) · shubham.singh.dataeng@gmail.com
