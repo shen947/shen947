@@ -1,8 +1,10 @@
 ### Hi, I'm Shubham 👋
 
-**Data Engineer · Applied AI · voice-first tools for India**
+**Give me the mess. I'll build the system.**
 
-By day I build cloud data platforms and LLM tools on enterprise data (GCP · BigQuery · Airflow · dbt). On the side I build open-source tools that turn speech and screenshots into working systems, each with tests, CI and an honest "where it fails" section. Based in Mumbai, India.
+I'm a data engineer in Mumbai. At work I build pipelines and AI tools on GCP, BigQuery, Airflow and dbt. After hours I build open-source tools that turn messy speech and screenshots into something that works, each with tests and an honest list of where it fails.
+
+[![Shubham Singh, drawn in lines of speech and SQL. Give me the mess, I'll build the system.](https://shen947.github.io/img/og.png)](https://shen947.github.io)
 
 #### 🚀 Featured projects
 
