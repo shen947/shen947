@@ -4,7 +4,7 @@
 
 I'm a data engineer and AI engineer in Mumbai. At work I build pipelines and AI tools on GCP, BigQuery, Airflow and dbt. After hours I build open-source tools that turn messy speech and screenshots into something that works.
 
-[![Shubham Singh, drawn in lines of speech and SQL. Give me the mess, I'll build the system.](https://shen947.github.io/img/og.png?v=4)](https://shen947.github.io)
+[![Shubham Singh, drawn in lines of speech and SQL. Give me the mess, I'll build the system.](https://shen947.github.io/img/og.png?v=5)](https://shen947.github.io)
 
 #### 🚀 Featured projects
 
